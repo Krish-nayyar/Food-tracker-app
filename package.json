@@ -1,0 +1,17 @@
+{
+  "name": "wasteless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WasteLess - an AI-powered smart pantry and food waste reduction platform (MERN)",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "dev": "concurrently -n api,web -c green,blue \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm start --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
